@@ -1,0 +1,10 @@
+# Data files are too big for GitHub and come from the BTAA dataset (see README)
+Data/
+
+# My own backups and study notebook
+Workbooks/Backups/
+Workbooks/what-lead-is-safe-clean-example.ipynb
+
+# Jupyter and Python extras
+.ipynb_checkpoints/
+__pycache__/
