@@ -73,3 +73,7 @@ what-lead-is-safe/
 
 **Data:** NCAA women's basketball game results and play-by-play (ESPN), shared through BTAA Love Data Week.
 **Tools:** Python, pandas, pyarrow, NumPy, matplotlib, seaborn
+
+## AI disclosure
+
+I used Claude (Anthropic) as a tutor and reviewer. It helped me think through the methodology, explained concepts and errors when I got stuck, reviewed my code, and drafted this README. I wrote all of the code myself. The question, methodology and conclusions are my own.
