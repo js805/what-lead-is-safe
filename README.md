@@ -24,7 +24,7 @@ Every coach and fan has asked it late in a close game: is this lead safe yet? I 
 2. **Built one row per game:** the score at 5:00, who was trailing and by how much, and whether they came back. Tied games were dropped, leaving 35,445.
 3. **Calculated the comeback rate for every lead size** and found the smallest lead that stays under 5%.
 4. **Checked the data gaps.** Only about 27% of 2016–2019 games have play-by-play, so I checked those seasons separately. They gave the same answer.
-5. **Tested on 2026.** The 2016–2025 rates predicted about 479 comebacks in 2026, and there were 503. Teams down 9 or more came back in only 15 of 3,804 games.
+5. **Tested on 2026.** 8.6% of trailing teams came back in 2026, close to 8.1% in 2016–2025, and the rates lined up lead by lead. Teams down 9 or more came back in only 15 of 3,804 games.
 
 ## Results
 
