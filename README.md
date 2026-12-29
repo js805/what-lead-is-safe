@@ -50,10 +50,6 @@ Every coach and fan has asked it late in a close game: is this lead safe yet? I 
 - **One moment only.** It only looks at 5:00 left.
 - **Coverage gap.** 2016–2019 is a sample of games, not every game, although both eras gave the same answer.
 
-## What I learned
-
-I first built everything on the 2025 season alone. That gave an answer of 11 points, and running all ten seasons turned up data problems one season never showed. With ten seasons the answer was 9. Next time, I'll look over all of the data first to catch problems early, and then build on a smaller piece of it.
-
 ## Run it yourself
 
 1. Download the data from the [BTAA Love Data Week 2027 NCAA women's basketball dataset](https://uofi.app.box.com/s/vhbl9evt5aoqyiduq4pkgehm5on9cuaq) (more about the event: [BTAA Love Data Week](https://btaa.org/technology/love-data-week)).
