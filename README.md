@@ -52,7 +52,7 @@ Every coach and fan has asked it late in a close game: is this lead safe yet? I 
 
 ## What I learned
 
-I first built everything on the 2025 season alone. That gave an answer of 11 points, and running all ten seasons turned up data problems one season never showed. With ten seasons the answer was 9. **Lesson: profile all of the data first, then build on a small slice.**
+I first built everything on the 2025 season alone. That gave an answer of 11 points, and running all ten seasons turned up data problems one season never showed. With ten seasons the answer was 9. Next time, I'll look over all of the data first to catch problems early, and then build on a smaller piece of it.
 
 ## Run it yourself
 
